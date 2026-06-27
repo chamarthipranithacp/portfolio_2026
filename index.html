@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Chamarthi Pranitha, an aspiring Artificial Intelligence & Machine Learning Engineer and Full-Stack Developer.">
+  <title>Chamarthi Pranitha | AI & ML Engineer & Full-Stack Developer</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- --- Header / Navigation --- -->
+  <header id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        CP<span>.</span>
+      </a>
+      <button class="mobile-nav-toggle" id="nav-toggle" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About & Edu</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact" class="btn-nav">Get In Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Welcome to my space</span>
+        <h4>Hello, I'm</h4>
+        <h1>Chamarthi Pranitha</h1>
+        <div class="hero-subtitle">
+          I build <span id="typewriter"></span><span class="typewriter-cursor">|</span>
+        </div>
+        <p class="hero-description">
+          An aspiring Artificial Intelligence and Machine Learning Engineer with expertise in Python, Machine Learning, and Full-Stack Development. I specialize in building intelligent, data-driven web applications and integrating Generative AI solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            View My Work <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            Get In Touch
+          </a>
+        </div>
+      </div>
+      
+      <div class="hero-image-container">
+        <div class="hero-image-glow"></div>
+        <div class="hero-image-wrapper">
+          <img src="profile.jpeg" alt="Chamarthi Pranitha" class="hero-image" onerror="this.src='profile (1).jpeg'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- About & Experience & Education Section --- -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Journey</span>
+        <h2>Experience & Education</h2>
+        <p>My academic path, professional training, and career achievements.</p>
+      </div>
+      
+      <div class="timeline-grid">
+        <!-- Experience Column -->
+        <div>
+          <h3 class="timeline-title">
+            <span><i class="fas fa-briefcase"></i></span> Work Experience
+          </h3>
+          <div class="timeline">
+            <!-- Experience Item -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="badge badge-accent">Internship</span>
+                  <span class="timeline-date"><i class="far fa-calendar-alt"></i> June 2025 – July 2025</span>
+                </div>
+                <h4 class="timeline-role">Full Stack Developer Trainee</h4>
+                <div class="timeline-company">ASAR IT TECHNOLOGIES Pvt. Ltd.</div>
+                <ul class="timeline-desc" style="margin-top: 1rem;">
+                  <li>Developed a role-based web application using React, Django, and Python to manage student submissions and approval workflows.</li>
+                  <li>Implemented secure access control and dynamic workflows for Admin, Faculty, and Student modules.</li>
+                  <li>Integrated frontend, backend, and database components to provide seamless functionality and enhanced user experience.</li>
+                  <li>Collaborated with a team of 7 members to develop, test, and optimize scalable web solutions.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education Column -->
+        <div>
+          <h3 class="timeline-title">
+            <span><i class="fas fa-graduation-cap"></i></span> Education
+          </h3>
+          <div class="edu-grid">
+            <!-- BTech Card -->
+            <div class="card edu-card">
+              <div class="edu-details">
+                <span class="timeline-date"><i class="far fa-calendar-alt"></i> 2023 - Present</span>
+                <h3 style="margin-top: 0.5rem;">BTech in CSE (AI & ML)</h3>
+                <p class="edu-institution">Madanapalle Institute of Technology and Science</p>
+              </div>
+              <div class="edu-grade">CGPA: 8.2</div>
+            </div>
+            
+            <!-- Intermediate Card -->
+            <div class="card edu-card">
+              <div class="edu-details">
+                <span class="timeline-date"><i class="far fa-calendar-alt"></i> 2021 - 2023</span>
+                <h3 style="margin-top: 0.5rem;">Intermediate Education</h3>
+                <p class="edu-institution">Board of Intermediate Education</p>
+              </div>
+              <div class="edu-grade">93%</div>
+            </div>
+            
+            <!-- SCC Card -->
+            <div class="card edu-card">
+              <div class="edu-details">
+                <span class="timeline-date"><i class="far fa-calendar-alt"></i> 2021</span>
+                <h3 style="margin-top: 0.5rem;">Secondary School Certificate</h3>
+                <p class="edu-institution">Board of Secondary Education</p>
+              </div>
+              <div class="edu-grade">100%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Skills Section --- -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Expertise</span>
+        <h2>My Skills</h2>
+        <p>A categorized overview of languages, frameworks, databases, and core concepts I specialize in.</p>
+      </div>
+
+      <div class="skills-container">
+        <!-- Programming Languages -->
+        <div class="card skills-category">
+          <h3><i class="fas fa-code"></i> Programming</h3>
+          <div class="skill-list">
+            <div class="skill-pill"><i class="fab fa-python" style="color: #3776ab;"></i> Python</div>
+            <div class="skill-pill"><i class="fab fa-js" style="color: #f7df1e;"></i> JavaScript</div>
+            <div class="skill-pill"><i class="fas fa-database" style="color: #38bdf8;"></i> SQL</div>
+            <div class="skill-pill"><i class="fab fa-html5" style="color: #e34f26;"></i> HTML5</div>
+            <div class="skill-pill"><i class="fab fa-css3-alt" style="color: #1572b6;"></i> CSS3</div>
+          </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="card skills-category">
+          <h3><i class="fas fa-layer-group"></i> Web Tech</h3>
+          <div class="skill-list">
+            <div class="skill-pill"><i class="fab fa-react" style="color: #61dafb;"></i> React.js</div>
+            <div class="skill-pill"><i class="fab fa-python" style="color: #092e20;"></i> Django</div>
+            <div class="skill-pill"><i class="fas fa-server"></i> REST APIs</div>
+          </div>
+        </div>
+
+        <!-- Databases & Tools -->
+        <div class="card skills-category">
+          <h3><i class="fas fa-tools"></i> Tools & DBs</h3>
+          <div class="skill-list">
+            <div class="skill-pill"><i class="fas fa-leaf" style="color: #47a248;"></i> MongoDB</div>
+            <div class="skill-pill"><i class="fab fa-git-alt" style="color: #f05032;"></i> Git</div>
+            <div class="skill-pill"><i class="fab fa-github"></i> GitHub</div>
+          </div>
+        </div>
+
+        <!-- AI & ML Concepts -->
+        <div class="card skills-category">
+          <h3><i class="fas fa-brain"></i> AI & ML</h3>
+          <div class="skill-list">
+            <div class="skill-pill"><i class="fas fa-robot"></i> Machine Learning</div>
+            <div class="skill-pill"><i class="fas fa-network-wired"></i> Artificial Intelligence</div>
+            <div class="skill-pill"><i class="fas fa-sparkles" style="color: #eab308;"></i> Generative AI</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Projects Section --- -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Portfolio</span>
+        <h2>Recent Projects</h2>
+        <p>A selection of projects demonstrating full-stack engineering, databases, and interactive interfaces.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="databases">Databases & APIs</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+        <!-- Project 1: No Due Portal -->
+        <div class="card project-card show" data-category="fullstack">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon"><i class="fas fa-file-invoice"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/chamarthipranithacp" target="_blank" class="project-link" title="View Source Code" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">No Due Portal</h3>
+            <p class="project-description">
+              A full-stack clearance system designed to eliminate clearance delays for students, faculty, and administrators. Supports role-based access controls and automated approvals.
+            </p>
+            <div class="project-tech">
+              <span>React.js</span>
+              <span>Django</span>
+              <span>Python</span>
+              <span>SQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: StudySphere -->
+        <div class="card project-card show" data-category="frontend">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon"><i class="fas fa-book-open"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/chamarthipranithacp" target="_blank" class="project-link" title="View Source Code" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" class="project-link" title="Live Demo" aria-label="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">StudySphere</h3>
+            <p class="project-description">
+              A fully responsive, highly modern e-learning frontend interface featuring clean navigation, course modules, and performance optimization for faster loads.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Netlify</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Faculty Timetable Management System -->
+        <div class="card project-card show" data-category="databases">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon"><i class="fas fa-calendar-alt"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/chamarthipranithacp" target="_blank" class="project-link" title="View Source Code" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Faculty Timetable System</h3>
+            <p class="project-description">
+              An academic scheduling system modeling relationships between subjects, faculty, and schedules. Normalizes schemas and enforces key constraints to prevent scheduling conflicts.
+            </p>
+            <div class="project-tech">
+              <span>SQL</span>
+              <span>Relational DB</span>
+              <span>Constraints</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Canteen Management System -->
+        <div class="card project-card show" data-category="databases">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon"><i class="fas fa-utensils"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/chamarthipranithacp" target="_blank" class="project-link" title="View Source Code" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Canteen Management System</h3>
+            <p class="project-description">
+              A database-driven ordering and transactional billing application. Handles relational tables for menu catalogs, user transactions, and order history seamlessly.
+            </p>
+            <div class="project-tech">
+              <span>SQL</span>
+              <span>Schema Design</span>
+              <span>Transactions</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Food Delivery System -->
+        <div class="card project-card show" data-category="databases">
+          <div class="project-content">
+            <div class="project-header">
+              <div class="project-icon"><i class="fas fa-motorcycle"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/chamarthipranithacp" target="_blank" class="project-link" title="View Source Code" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <h3 class="project-title">Food Delivery System</h3>
+            <p class="project-description">
+              A NoSQL platform designed with embedded data structures and query optimizations for lightning-fast customer profiles, orders, and restaurant record retrieval.
+            </p>
+            <div class="project-tech">
+              <span>MongoDB</span>
+              <span>NoSQL Modeling</span>
+              <span>CRUD APIs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Certifications & Achievements Section --- -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Milestones</span>
+        <h2>Certifications & Leadership</h2>
+        <p>A showcase of technical validation, community service, and hackathon milestones.</p>
+      </div>
+
+      <div class="certs-grid">
+        <!-- Cert 1 -->
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+          <div class="cert-info">
+            <h3>Python Programming</h3>
+            <p>Infosys Springboard</p>
+          </div>
+        </div>
+
+        <!-- Cert 2 -->
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fas fa-lightbulb"></i></div>
+          <div class="cert-info">
+            <h3>Intro to AI</h3>
+            <p>Infosys Springboard</p>
+          </div>
+        </div>
+
+        <!-- Achievement 1 -->
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fas fa-trophy"></i></div>
+          <div class="cert-info">
+            <h3>Hackathon Innovator</h3>
+            <p>Smart India Hackathon (SIH) 2025 contributor</p>
+          </div>
+        </div>
+
+        <!-- Achievement 2 -->
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fas fa-users-cog"></i></div>
+          <div class="cert-info">
+            <h3>Department VP</h3>
+            <p>Vice President of CSE (AI & ML) Department</p>
+          </div>
+        </div>
+
+        <!-- Achievement 3 -->
+        <div class="card cert-card">
+          <div class="cert-icon"><i class="fas fa-hand-holding-heart"></i></div>
+          <div class="cert-info">
+            <h3>AIMEX 2025 Volunteer</h3>
+            <p>Organizing member of AI exhibits & events</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Contact Section --- -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="badge">Connection</span>
+        <h2>Get In Touch</h2>
+        <p>Feel free to reach out for internship opportunities, collaboration, or technical discussions!</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Details -->
+        <div class="contact-info-list">
+          <!-- Email Info -->
+          <div class="card contact-item">
+            <div class="contact-item-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-item-details">
+              <h4>Email Me</h4>
+              <div class="contact-value-wrapper">
+                <a href="mailto:chamarthipranithacp@gmail.com" id="email-link">chamarthipranithacp@gmail.com</a>
+                <button class="copy-btn" data-clipboard="chamarthipranithacp@gmail.com" aria-label="Copy Email" title="Copy Email">
+                  <i class="far fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone Info -->
+          <div class="card contact-item">
+            <div class="contact-item-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <div class="contact-item-details">
+              <h4>Call Me</h4>
+              <div class="contact-value-wrapper">
+                <a href="tel:+919866830039" id="phone-link">+91 9866830039</a>
+                <button class="copy-btn" data-clipboard="+919866830039" aria-label="Copy Phone Number" title="Copy Phone">
+                  <i class="far fa-copy"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Location Info -->
+          <div class="card contact-item">
+            <div class="contact-item-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-item-details">
+              <h4>Location</h4>
+              <p>Madanapalle, Andhra Pradesh, India</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="card">
+          <form class="contact-form" id="portfolio-contact-form">
+            <div>
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required>
+            </div>
+            <div>
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group-full">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Discussion" required>
+            </div>
+            <div class="form-group-full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Hi Pranitha, I would love to collaborate..." required></textarea>
+            </div>
+            <div class="form-group-full">
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                Send Message <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+            <div class="form-status" id="form-status-msg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Footer --- -->
+  <footer>
+    <div class="container footer-content">
+      <p class="footer-text">
+        &copy; 2026 Chamarthi Pranitha. All rights reserved.
+      </p>
+      <div class="social-links">
+        <a href="https://github.com/chamarthipranithacp" target="_blank" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/pranithachamarthi" target="_blank" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:chamarthipranithacp@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
